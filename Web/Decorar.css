@@ -1,0 +1,29 @@
+body {
+
+    background-color: black;
+    color: white;
+
+    }
+
+@font-face {
+font-family: 'Beauty';
+src: url('../Recursos/Fontes/Beauty.ttf');
+}
+
+.assinatura {
+    
+    font-family: 'Beauty', cursive !important;
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+    font-size: 25px;
+    transform: translateX(-50%);
+    margin: 0;
+}
+
+.Tela {
+
+display: none;
+
+}
