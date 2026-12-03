@@ -1,91 +1,111 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Project Login</title>
-    
+
     <link rel="stylesheet" href="Decorar.css">
     <script src="Funcoes.js" defer></script>
-    
+
 
 <body>
 
     <!--Minha Marca-->
 
-<section>
+    <section>
 
-    <header>
-        <h6 class="assinatura">Roque Ferreira</h6>
-    </header>
+        <header>
+            <h3 class="assinatura">Roque Ferreira</h6>
+        </header>
 
     </section>
 
     <!--Inicio-->
-    
-  <main>
 
-    <section id="Inicial">
+    <main>
 
-    <h1> First Login</h1>
-    <p> Welcome to my first Login</p>
-      <p id="Prosseguir">Clique na tela para prosseguir</p>
+        <section id="Inicial">
 
-    </section>
+            <h1> First Login</h1>
+            <p> Welcome to my first Login</p>
+            <p id="Prosseguir">Clique na tela para prosseguir</p>
 
-    <!-- Cadastro-->
-     <section id="Cadastro" class="Tela">
-        <h2>Create Account</h2>
+        </section>
 
-        <form>
+        <!-- Cadastro-->
+        <section id="Cadastro" class="Body">
+            <h2>Create Account</h2>
 
-            <label for="Nome">Name Complete</label>
-            <input type="text" id="Nome" Nome="nome" placeholder="Enter your Name Complete">
+            <form>
 
-            <label for="Email">Email</label>
-            <input type="email" id="email" email="email" placeholder="xxxxxxxxx@gmail.com">
+                <div class="NomeCadastro">
+                    <label for="Nome">Name Complete</label>
+                    <input type="text" id="Nome" Nome="nome" placeholder="Enter your Name Complete">
+                </div>
 
-            <label for="Senha">Password</label>
-            <input type="senha" id="senha" senha="senha" placeholder="Create one Password">
+                <div class="EmailCadastro">
+                    <label for="Email">Email</label>
+                    <input type="email" id="email" email="email" placeholder="xxxxxxxxx@gmail.com">
 
-            <label for="Confirmar Senha">Confirm Password</label>
-            <input type="confirmar" id="confirmar" confirmar="confirmar" placeholder="Enter Again">
+                </div>
 
-                <button type="submit">Create</button>
+                <div class="SenhaCadastro">
+                    <label for="Senha">Password</label>
+                    <input type="senha" id="senha" senha="senha" placeholder="Create one Password">
+                </div>
 
-        </form>
+                <div class="ConfirmarSenha">
+                    <label for="Confirmar Senha">Confirm Password</label>
+                    <input type="confirmar" id="confirmar" confirmar="confirmar" placeholder="Enter Again">
+                </div>
+
+                <button class="CreateBotao" type="submit">Create</button>
+
+            </form>
 
         </section>
 
 
         <!--Sistema de login-->
 
-     <section id="Login" class="Tela">
+        <section id="Login" class="Body">
 
-        <h2>Login</h2>
+            <h2>Login</h2>
 
-        <form>
+            <form>
 
-            <label for="Email">Email</label>
-            <input type="email" id="email" email="email" placeholder="xxxxxxxxx@gmail.com">
+                <div class="NomeLogin">
+                    <label for="Nome">Name Complete</label>
+                    <input type="text" id="Nome" Nome="nome" placeholder="Enter your Name Complete">
+                </div>
 
-            <label for="Senha">Password</label>
-            <input type="senha" id="senha" senha="senha" placeholder="Enter your Password">
+                <div class="EmailLogin">
+                    <label for="Email">Email</label>
+                    <input type="email" id="email" email="email" placeholder="xxxxxxxxx@gmail.com">
+                </div>
 
-                <button type="submit">Enter</button>
+                <div class="SenhaLogin">
+                    <label for="Senha">Password</label>
+                    <input type="senha" id="senha" senha="senha" placeholder="Enter your Password">
+                </div>
 
-        </form>
+                <button class="LoginBotao" type="submit">Enter</button>
 
-
-
-
-
-    
-
+            </form>
 
 
 
-</main>
+
+
+
+
+
+
+
+    </main>
 
 </body>
+
 </html>
